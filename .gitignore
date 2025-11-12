@@ -1,0 +1,19 @@
+# Training outputs
+train/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments (optional)
+.venv/
+venv/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
