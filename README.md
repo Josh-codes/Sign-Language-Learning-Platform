@@ -9,7 +9,6 @@ Real-time ASL alphabet practice app powered by a YOLO model and a simple Tkinter
 - YOLO-based detection running locally
 - Target sign image and label for quick reference
 - Streak goal (default 5) to confirm a correct sign
-- Gamification: +10 points per completed sign, level up every 50 points
 - Simple navigation: Previous / Next
 - Works with common image formats, including optional AVIF support
 
@@ -20,7 +19,6 @@ Real-time ASL alphabet practice app powered by a YOLO model and a simple Tkinter
 - `my_model.pt` — YOLO model weights used by the trainer (copy your best model here)
 - `sign_images/` — Reference images for each sign class (A.avif, B.png, etc.)
 - `Train_YOLO_Models (5).ipynb` — Colab notebook to train a custom YOLO model
-- `train/` — Example training outputs (args, results, weights)
 
 
 ## Requirements
