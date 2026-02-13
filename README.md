@@ -13,6 +13,17 @@ Real-time ASL alphabet practice app powered by a YOLO model and a simple Tkinter
 - Simple navigation: Previous / Next
 - Works with common image formats, including optional AVIF support
 
+## Demo
+![Example screenshot](./img/demo2.gif)
+![Example screenshot](./img/demo1.gif)
+
+## Example Screenshot
+
+![Example screenshot](./img/cap1.PNG)
+![Example screenshot](./img/cap2.PNG)
+![Example screenshot](./img/cap3.PNG)
+![Example screenshot](./img/cap4.PNG)
+
 
 ## Project Structure
 
@@ -21,7 +32,6 @@ Real-time ASL alphabet practice app powered by a YOLO model and a simple Tkinter
 - `sign_images/` — Reference images for each sign class (A.avif, B.png, etc.)
 - `Train_YOLO_Models (5).ipynb` — Colab notebook to train a custom YOLO model
 - `train/` — Example training outputs (args, results, weights)
-
 
 ## Requirements
 
@@ -99,6 +109,9 @@ Use `Train_YOLO_Models (5).ipynb` to:
 After training:
 - Copy `runs/detect/train/weights/best.pt` (or your preferred checkpoint) into this repo as `my_model.pt`.
 
+I have used the colab notebook made by @EdjeElectronics 
+Thankyou @EdjeElectronics for making such wonderful videos and notebooks on object detections!!!
+
 
 ## Troubleshooting
 
@@ -128,6 +141,3 @@ After training:
 - The UI is simple by design to keep focus on practice; feel free to tweak fonts, colors, and layout.
 
 
-## License
-
-Choose a license (e.g., MIT) and add a `LICENSE` file for your GitHub repo.

@@ -50,7 +50,7 @@ class SignLanguageTrainer:
 
         self._build_layout()
         self._update_status("Initializing…")
-        # self._update_target_display(progress_message="Streak: 0/5")
+        self._update_target_display(progress_message="Streak: 0/5")
         self.start_camera()
 
     def _style_ui(self) -> None:
@@ -196,7 +196,7 @@ class SignLanguageTrainer:
     def reset_progress(self) -> None:
         self.current_index = 0
         self.correct_streak = 0
-        # self._update_target_display(progress_message="Streak: 0/5")
+        self._update_target_display(progress_message="Streak: 0/5")
 
     def _schedule_frame_update(self) -> None:
         if self.is_running:
