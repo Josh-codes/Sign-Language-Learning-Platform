@@ -18,10 +18,10 @@ Real-time ASL alphabet practice app powered by a YOLO model and a simple Tkinter
 
 ## Example Screenshot
 
-![Example screenshot](./img/cap1.PNG)
-![Example screenshot](./img/cap2.PNG)
-![Example screenshot](./img/cap3.PNG)
-![Example screenshot](./img/cap4.PNG)
+![Example screenshot](./img/cap1.png)
+![Example screenshot](./img/cap2.png)
+![Example screenshot](./img/cap3.png)
+![Example screenshot](./img/cap4.png)
 
 
 ## Project Structure
